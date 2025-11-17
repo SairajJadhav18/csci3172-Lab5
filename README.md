@@ -6,9 +6,9 @@ Term: Fall 2025
 Assignment: Lab 5 — Personal Developer Portfolio
 Instructor: 
 
-GitLab URL:
-Timberlea URL:
-Netlify URL:
+GitLab URL: https://git.cs.dal.ca/sjadhav/csci-3172.git
+
+Netlify URL: https://glittery-bunny-341367.netlify.app/
 
 1. Overview
 
